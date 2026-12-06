@@ -11,6 +11,10 @@ public static class Loc
 {
     private static readonly Dictionary<string, string> English = new()
     {
+        ["TextCut"] = "Cut",
+        ["TextCopy"] = "Copy",
+        ["TextPaste"] = "Paste",
+        ["TextSelectAll"] = "Select all",
         ["AppTitle"] = "sOC Lucia",
         ["AboutTitle"] = "About",
         ["AboutTooltip"] = "About",
@@ -663,6 +667,10 @@ public static class Loc
 
     private static readonly Dictionary<string, string> Spanish = new()
     {
+        ["TextCut"] = "Cortar",
+        ["TextCopy"] = "Copiar",
+        ["TextPaste"] = "Pegar",
+        ["TextSelectAll"] = "Seleccionar todo",
         ["AppTitle"] = "sOC Lucia",
         ["AboutTitle"] = "Acerca de",
         ["AboutTooltip"] = "Acerca de",

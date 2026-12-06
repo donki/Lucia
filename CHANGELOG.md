@@ -1,5 +1,22 @@
 # Changelog — sOC Lucia
 
+## 2026.12.7.0 — Menú de los cuadros de texto / Text-box menu
+
+**Español**
+
+- **Botón derecho en los cuadros de texto** (la pregunta, los ajustes, las claves…): Cortar, Copiar,
+  Pegar y Seleccionar todo, con sus iconos, en el idioma de la aplicación y con el aspecto de los demás
+  menús, en claro y en oscuro, en vez del menú gris de Windows. En una contraseña no se puede ni
+  cortar ni copiar.
+- Banco de pruebas: **580 pruebas**, todas en verde, también las que abren ventanas.
+
+**English**
+
+- **Right-click on text boxes** (the question, the settings, the keys…): Cut, Copy, Paste and Select
+  all, with their icons, in the app's language and with the look of the other menus, in light and
+  dark, instead of the grey Windows menu. A password can't be cut or copied.
+- Test bench: **580 tests**, all passing, including the ones that open windows.
+
 ## 2026.10.23.8 — Catálogos navegables / Browsable catalogs
 
 **Español**

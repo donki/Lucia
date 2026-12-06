@@ -64,6 +64,7 @@ public partial class App : Application
         if (AppSettings.Current.Language is { } language)
             Loc.Use(language);
         ThemeManager.Apply();
+        TextMenu.Install(Loc.Get);
         Door.Apply();
         var window = new MainWindow();
         MainWindow = window;
